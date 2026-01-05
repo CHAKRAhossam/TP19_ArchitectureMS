@@ -1,18 +1,51 @@
-﻿# TP19 - Eureka Server
+﻿# TP19 - Eureka Service Discovery
 
-## Description
-Service de decouverte Eureka
+## 📋 Description
 
-## Technologies
-Java, Spring Cloud, Eureka
+Implementation of Netflix Eureka Server for service discovery in microservices architecture. Enables automatic registration and discovery of services.
 
-## Structure
-`$(System.Collections.Hashtable.struct)`
+## 🛠️ Technologies
 
-## Auteur
+| Technology | Purpose |
+|------------|---------|
+| Java 17+ | Programming Language |
+| Spring Boot 3.x | Application Framework |
+| Spring Cloud Netflix | Eureka Integration |
+| Maven | Build Tool |
+
+## 📁 Project Structure
+
+```
+TP19-Microservices/
+├── EurekaServer/
+│   ├── src/main/java/
+│   │   └── EurekaServerApplication.java
+│   ├── src/main/resources/
+│   │   └── application.yml
+│   └── pom.xml
+├── pom.xml
+└── README.md
+```
+
+## 🚀 Getting Started
+
+```bash
+# Clone repository
+git clone https://github.com/CHAKRAhossam/TP19_ArchitectureMS.git
+cd TP19_ArchitectureMS
+
+# Run Eureka Server
+cd EurekaServer
+mvn spring-boot:run
+```
+
+Access Eureka Dashboard: `http://localhost:8761`
+
+## 👤 Author
+
 **CHAKRA Hossam**
 
-## Captures
+## 📸 Screenshots
 <img width="564" height="283" alt="image" src="https://github.com/user-attachments/assets/97c6202c-3e53-42f6-a306-ceec881ba19e" />
 <img width="574" height="282" alt="image" src="https://github.com/user-attachments/assets/41490dfe-087e-40cf-aae8-9c8c3cb3c697" />
 <img width="568" height="283" alt="image" src="https://github.com/user-attachments/assets/256d2e04-9fe0-445a-80cd-8c7031d4461d" />
